@@ -1,0 +1,21 @@
+CINELIVRE - STREAMER DE EXEMPLO
+==============================
+
+1. Abra a pasta.
+2. Dê dois cliques em index.html.
+3. O site abre no navegador.
+4. É necessário internet para carregar capas e vídeos do YouTube.
+
+ARQUIVOS
+- index.html    -> estrutura do site
+- style.css     -> visual responsivo
+- script.js     -> catálogo, busca, filtros, player e favoritos
+
+IMPORTANTE
+O projeto não hospeda nem baixa filmes. Ele apenas incorpora/abre conteúdos do YouTube.
+Os exemplos diretos foram escolhidos entre obras apresentadas como domínio público ou publicadas gratuitamente em canais do YouTube. Disponibilidade e incorporação podem mudar.
+
+Para adicionar mais vídeos:
+Abra script.js e duplique um objeto da lista "movies".
+Use o ID do vídeo do YouTube no campo videoId.
+Exemplo: em https://www.youtube.com/watch?v=ABC123, o ID é ABC123.

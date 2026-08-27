@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08090c" />
+  <title>CineLivre • Filmes grátis no YouTube</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="CineLivre">
+      <span class="brand-mark">▶</span>
+      <span>Cine<span>Livre</span></span>
+    </a>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#catalogo">Filmes</a>
+      <a href="#favoritos">Minha lista</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Pesquisar">⌕</button>
+      <div class="avatar">RV</div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="eyebrow">DESTAQUE • CINEMA CLÁSSICO</span>
+        <h1>The General</h1>
+        <p>Comédia muda de Buster Keaton (1926). Exemplo de filme clássico em domínio público, reproduzido diretamente pelo YouTube.</p>
+        <div class="hero-meta">
+          <span>1926</span><span>•</span><span>Comédia</span><span>•</span><span>Domínio público</span>
+        </div>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" data-play="aD09XM05znI" data-title="The General (1926)">▶ Assistir agora</button>
+          <button class="btn btn-secondary" data-info="The General">ⓘ Mais informações</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-panel" id="searchPanel">
+      <div class="search-box">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Buscar no catálogo..." autocomplete="off" />
+        <button id="clearSearch" aria-label="Limpar busca">×</button>
+      </div>
+    </section>
+
+    <section class="content" id="catalogo">
+      <div class="section-head">
+        <div>
+          <span class="kicker">CATÁLOGO</span>
+          <h2>Filmes grátis no YouTube</h2>
+        </div>
+        <div class="filters" id="filters"></div>
+      </div>
+
+      <div class="movie-grid" id="movieGrid"></div>
+    </section>
+
+    <section class="content compact" id="favoritos">
+      <div class="section-head">
+        <div>
+          <span class="kicker">SALVOS NESTE NAVEGADOR</span>
+          <h2>Minha lista</h2>
+        </div>
+      </div>
+      <div class="movie-grid" id="favoriteGrid"></div>
+      <p class="empty" id="favoriteEmpty">Você ainda não adicionou nenhum filme à sua lista.</p>
+    </section>
+
+    <section class="legal-note">
+      <strong>Sobre os vídeos:</strong> este modelo usa apenas exemplos de obras apresentadas como domínio público ou publicadas gratuitamente em canais do YouTube. A disponibilidade pode mudar conforme região, canal e regras do YouTube. O site não hospeda nem baixa filmes.
+    </section>
+  </main>
+
+  <div class="modal" id="playerModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="player"></div>
+    <div class="player-shell">
+      <button class="close-btn" data-close="player" aria-label="Fechar">×</button>
+      <div class="video-frame">
+        <iframe id="youtubePlayer" title="Player do YouTube" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <div class="player-info">
+        <span>ASSISTINDO AGORA</span>
+        <h3 id="playerTitle">Filme</h3>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="infoModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="info"></div>
+    <div class="info-card">
+      <button class="close-btn" data-close="info" aria-label="Fechar">×</button>
+      <span class="kicker">INFORMAÇÕES</span>
+      <h3 id="infoTitle">Filme</h3>
+      <p id="infoText"></p>
+      <div id="infoBadges" class="info-badges"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="brand footer-brand"><span class="brand-mark">▶</span><span>Cine<span>Livre</span></span></div>
+    <p>Interface demonstrativa em HTML, CSS e JavaScript. Reprodução incorporada do YouTube.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
